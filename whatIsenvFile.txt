@@ -1,0 +1,2 @@
+to store the connection URLS for db variables. we will access this file and get this variavle instead of using the entire url all the time
+
